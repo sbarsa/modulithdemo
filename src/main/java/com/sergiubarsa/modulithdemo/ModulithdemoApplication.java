@@ -12,4 +12,6 @@ public class ModulithdemoApplication {
 		SpringApplication.run(ModulithdemoApplication.class, args);
 	}
 
+
+
 }

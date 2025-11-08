@@ -18,6 +18,7 @@ public class Domain1Service {
         this.repo = repo;
     }
 
+    @Transactional
     public void placeOrder(Order order) {
         Order savedOrder = repo.save(order);
         eventPublisher.publishEvent(new CompanyWideEvent(savedOrder.getId()));
