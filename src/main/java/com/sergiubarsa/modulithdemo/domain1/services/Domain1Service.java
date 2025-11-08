@@ -7,6 +7,8 @@ import org.springframework.context.ApplicationEventPublisher;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
+import java.util.List;
+
 @Service
 public class Domain1Service {
 
@@ -24,4 +26,7 @@ public class Domain1Service {
         eventPublisher.publishEvent(new CompanyWideEvent(savedOrder.getId()));
     }
 
+    public List<Order> getAllOrders() {
+        return repo.findAll();
+    }
 }
