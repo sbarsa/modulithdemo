@@ -1,0 +1,12 @@
+type Order {
+  id: ID
+  orderNumber: String
+  customerName: String
+  orderDate: String
+  status: String
+  totalAmount: String
+}
+
+type Query {
+  orders: [Order]
+}
